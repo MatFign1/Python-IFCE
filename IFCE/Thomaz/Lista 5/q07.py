@@ -9,7 +9,7 @@ def fatorial(numero):
 def binomio(n, p):
     if p < 0 or p > n:
         return "Erro: 'p' deve ser maior ou igual a 0 e menor ou igual a 'n'."
-    
+
     # Aplicação da fórmula: n! / (p! * (n - p)!)
     coeficiente = fatorial(n) // (fatorial(p) * fatorial(n - p))
     return coeficiente
